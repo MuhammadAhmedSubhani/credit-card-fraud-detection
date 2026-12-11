@@ -1,0 +1,31 @@
+CREDIT CARD FRAUD DETECTION — QUICK START
+
+Run these commands from the project root in the VS Code terminal.
+
+1) Activate your environment:
+   .\.venv\Scripts\Activate.ps1
+
+2) Install packages (first time only):
+   pip install -r requirements.txt
+
+3) Data gathering:
+   python scripts/download_dataset.py
+
+4) Data loading:
+   python -m src.data_loader
+
+5) Data analysis (EDA):
+   python -m src.eda
+
+6) Data preprocessing:
+   python -m src.data_preprocessing
+
+7) Data splitting + model training + model evaluation:
+   python -m src.train
+
+8) Application:
+   python app.py
+
+9) Open http://127.0.0.1:5000
+
+Read README.md for the full workflow and VIVA_NOTES.md for viva preparation.
